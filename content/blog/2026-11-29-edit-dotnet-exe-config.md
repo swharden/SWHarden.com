@@ -5,7 +5,7 @@ Date: 2026-11-29 18:49:00
 tags: ["csharp"]
 ---
 
-**.NET Applications can load configuration from text files adjacent to the executable, but configuration in single-file apps is more challenging. This article describes a strategy for loading configuration from a fixed-length string that can be modified by editing the binary content of the file without requiring source code or recompiling.** The key strategy is to reserve a fixed-size region of memory by encoding config as JSON in a padded UTF-8 string. A binary file editor can modify the bytes in that string and the executable will run fine as long as the total size of the string remains the same, preserving the file offset. This strategy is demonstrated as a .NET Console application and also a .NET WinForm application.
+**This article describes a strategy for designing single-file .NET applications that load configuration from a fixed-length string that can be modified by editing the binary content of the file without requiring source code or recompiling.** The key strategy is to reserve a fixed-size region of memory by encoding config as JSON in a padded UTF-8 string. A binary file editor can modify the bytes in that string and the executable will run fine as long as the total size of the string remains the same, preserving the file offset. This strategy is demonstrated as a .NET Console application and also a .NET WinForm application.
 
 ## Theory of Operation
 
