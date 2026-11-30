@@ -1,6 +1,6 @@
 ---
-title: How to Modify Configuration in a .NET Executable without Recompiling
-description: Storing configuration in a fixed-length string allows its values to be edited directly in the compiled file without requiring source code or recompiling.
+title: Modify Configuration in a .NET Executable without Recompiling
+description: Storing configuration in a fixed-length whitespace-padded JSON string allows values to be edited directly in the compiled file without requiring source code or recompiling.
 Date: 2026-11-29 18:49:00
 tags: ["csharp"]
 ---
