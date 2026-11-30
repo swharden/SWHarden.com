@@ -89,8 +89,11 @@ There are also deployment tradeoffs. Each configured copy of the application bec
 ## Resources
 
 * [SelfModifyingApp on GitHub](https://github.com/swharden/self-modifying-dotnet) - contains a simple console demo app and a more advanced WinForms demo app with post-publish initialization logic.
-* [Create a single file for application deployment (.NET)](https://learn.microsoft.com/dotnet/core/deploying/single-file) - official documentation for bundling, compression, and single-file behavior.
-* [`OpCodes.Ldstr` (.NET)](https://learn.microsoft.com/dotnet/api/system.reflection.emit.opcodes.ldstr?view=net-10.0) - describes how managed IL refers to string literals stored in metadata.
+* [Create a single file for application deployment (.NET docs)](https://learn.microsoft.com/dotnet/core/deploying/single-file) - official documentation for bundling, compression, and single-file behavior.
+* [OpCodes.Ldstr (.NET docs)](https://learn.microsoft.com/dotnet/api/system.reflection.emit.opcodes.ldstr?view=net-10.0) - describes how managed IL refers to string literals stored in metadata.
 * [How MSBuild generates manifest file names](https://learn.microsoft.com/dotnet/core/resources/manifest-file-names) - documentation for .NET manifest resources as an alternative for read-only embedded data.
 * [Self-modifying executables in Rust](https://blog.dend.ro/self-modifying-rust/) - demonstrates storing a run counter in a named executable section and updating a copied binary between runs.
 * [A Go executable with appended attachments](https://github.com/maja42/ember) - demonstrates adding and reading files appended to a compiled executable, without reserving a fixed-size region in its original contents.
+* [How to store large amounts of data in a program](https://developers.redhat.com/blog/2019/07/05/how-to-store-large-amounts-of-data-in-a-program) - explains embedding a separate data section in an ELF executable and replacing it with `objcopy`, including why replacement data must keep the same size.
+* [FileSquish](https://github.com/Nitro70/FileSquish) - a .NET self-extracting archive example that appends compressed data to a stub executable and reads it back from the file footer.
+* [Appacker](https://github.com/SerGreen/Appacker) - a Windows portable application packer that appends application files to a wrapper EXE and can repack changes, including settings, after the application closes.
