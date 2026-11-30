@@ -82,8 +82,8 @@ dotnet publish myProject.csproj
 
 ## Resources
 
-* [SelfModifyingApp project source](https://github.com/swharden/self-modifying-dotnet) — contains the WinForms app, the console example, and the post-publish initialization logic.
-* [Create a single file for application deployment (.NET)](https://learn.microsoft.com/dotnet/core/deploying/single-file) — official documentation for bundling, compression, and single-file behavior.
-* [`OpCodes.Ldstr` (.NET)](https://learn.microsoft.com/dotnet/api/system.reflection.emit.opcodes.ldstr?view=net-10.0) — describes how managed IL refers to string literals stored in metadata.
-* [How MSBuild generates manifest file names](https://learn.microsoft.com/dotnet/core/resources/manifest-file-names) — documentation for .NET manifest resources as an alternative for read-only embedded data.
-* [Self-modifying executables in Rust](https://blog.dend.ro/self-modifying-rust/) — a related example that updates data in a named executable section.
+* [SelfModifyingApp on GitHub](https://github.com/swharden/self-modifying-dotnet) - contains a simple console demo app and a more advanced WinForms demo app with post-publish initialization logic.
+* [Create a single file for application deployment (.NET)](https://learn.microsoft.com/dotnet/core/deploying/single-file) - official documentation for bundling, compression, and single-file behavior.
+* [`OpCodes.Ldstr` (.NET)](https://learn.microsoft.com/dotnet/api/system.reflection.emit.opcodes.ldstr?view=net-10.0) - describes how managed IL refers to string literals stored in metadata.
+* [How MSBuild generates manifest file names](https://learn.microsoft.com/dotnet/core/resources/manifest-file-names) - documentation for .NET manifest resources as an alternative for read-only embedded data.
+* [Self-modifying executables in Rust](https://blog.dend.ro/self-modifying-rust/) - a related example that updates data in a named executable section.
