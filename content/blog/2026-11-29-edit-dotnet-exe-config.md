@@ -15,6 +15,10 @@ An ordinary C# string literal is not a dependable writable slot in an executable
 
 Instead of hoping a source literal lands in a convenient place, I make the data region explicit. The demo uses the `<<CFG:BEGIN>>` as a begin marker, followed by a 1024 byte payload, then `<<CFG:END>>` as an end marker.
 
+<a href="https://swharden.com/static/2026/11/29/hex.png">
+<img src="https://swharden.com/static/2026/11/29/hex.png">
+</a>
+
 I prefer not to store the string as a `string` because C# stores strings in UTF-16 so they're not readily visible in a binary editor. Storing strings in a `ReadOnlySpan<byte>` and appending strings with `u8` causes them to be stored in the compiled executable as UTF-8, making the strings easily visible in binary editors. It also makes the start and end sequences easily locatable with a simple string search.
 
 I wrap this functionality in a `static class` with `static readonly` configuration values, then have the initializer read the configuration string, parse the JSON between the markers, and assign values to the various class properties by reading those values out of the JSON document.
