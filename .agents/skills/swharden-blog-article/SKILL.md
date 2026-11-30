@@ -25,10 +25,13 @@ Use this skill when asked to create a new article from scratch for this reposito
 
 ## Match the recent voice
 
+- Use only straight ASCII apostrophes and quotation marks (`'` and `"`) in article text. Never use curly single or double quotation marks.
+- Never use em dashes; use a hyphen (`-`) instead.
+
 Recent articles are practical first-person technical tutorials and project writeups. They usually:
 
 - Open with a bold, direct summary of the result or central claim, then explain why the author explored it and what the reader will learn.
-- Use first person for genuine experience and judgment (“I found…”, “I use…”), with a conversational, curious, matter-of-fact tone. A little dry humor is natural when it fits; avoid sales language, hype, and generic motivational introductions.
+- Use first person for genuine experience and judgment ("I found...", "I use..."), with a conversational, curious, matter-of-fact tone. A little dry humor is natural when it fits; avoid sales language, hype, and generic motivational introductions.
 - Give readers enough detail to reproduce or understand the work: concrete parts, commands, wiring, setup, code, screenshots, diagrams, and links to full source where available.
 - Break a long tutorial into descriptive `##` sections. Add compact lists or numbered steps when they make a procedure easier to follow. Explain code before or after it rather than leaving a large unexplained block.
 - Describe tradeoffs and limitations candidly, including what has not been tested. Connect the article to relevant earlier posts or projects where useful.
